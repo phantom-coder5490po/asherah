@@ -89,7 +89,7 @@ jobs:
           go install gotest.tools/gotestsum@latest
 
       - name: Run linters
-        uses: golangci/golangci-lint-action@051d91933864810ecd5e2ea2cfd98f6a5bca5347 # v6.3.2
+        uses: golangci/golangci-lint-action@0a35821d5c230e903fcfe077583637dea1b27b47 # v9.0.0
         with:
           version: 'v1.64.2'
           skip-cache: true
