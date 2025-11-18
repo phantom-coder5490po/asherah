@@ -58,7 +58,7 @@ jobs:
           fi
         shell: bash
       - name: Create release
-        uses: ncipollo/release-action@aa3b2fa675dd00a28f946e5c0390de0a6eb89770
+        uses: ncipollo/release-action@8c0975efaeaa2c74f32aa59c4df396c673acfaa5
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
